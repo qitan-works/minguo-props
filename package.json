@@ -28,7 +28,7 @@
     "@fontsource/huninn": "5.3.1",
     "@fontsource/iansui": "5.3.1",
     "@fontsource/lxgw-wenkai-tc": "5.3.1",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "harfbuzzjs": "1.6.4",
     "typescript": "7.0.2",
     "woff2-encoder": "2.0.0"

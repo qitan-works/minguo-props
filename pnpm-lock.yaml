@@ -12,8 +12,8 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       '@fontsource/cactus-classical-serif':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 5.3.2
+        version: 5.3.2
       '@fontsource/huninn':
         specifier: 5.3.1
         version: 5.3.1
@@ -41,8 +41,8 @@ packages:
   '@fontsource-variable/noto-serif-tc@5.3.1':
     resolution: {integrity: sha512-IW3Pydbc5NWA5JNPyk2SST3x85STRtakYXs4HQKU2cv3xB4Y192z1OV2z09XOS9TcZckbPPzagpQ1lgeBjSFNw==}
 
-  '@fontsource/cactus-classical-serif@5.3.1':
-    resolution: {integrity: sha512-NQ5PU3v+DpOMaK51CMGHvo/XNgR0xzhSwIP6AE4A2JI/ISZMZ4D7kSnqPNRGpDB5GHvzIRkrYQ90l8n03Qyx7A==}
+  '@fontsource/cactus-classical-serif@5.3.2':
+    resolution: {integrity: sha512-LTiipd8UwaznutositN4fLWKBOEObC0cstPv3ell29JNuF+BXskcADZKJqYMttw1E4ZfNZLkSJoLF7QsvW4ncg==}
 
   '@fontsource/huninn@5.3.1':
     resolution: {integrity: sha512-HtOVUW6s2t0pLPG0eKNh+WFAb345BYax0/4HJWpbfcEE9vXteHrm/guhmP+gBu/zBcgze3I1IstEz6ztr8JYfw==}
@@ -195,7 +195,7 @@ snapshots:
 
   '@fontsource-variable/noto-serif-tc@5.3.1': {}
 
-  '@fontsource/cactus-classical-serif@5.3.1': {}
+  '@fontsource/cactus-classical-serif@5.3.2': {}
 
   '@fontsource/huninn@5.3.1': {}
 

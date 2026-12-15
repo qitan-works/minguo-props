@@ -18,8 +18,8 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       '@fontsource/iansui':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 5.3.2
+        version: 5.3.2
       '@fontsource/lxgw-wenkai-tc':
         specifier: 5.3.1
         version: 5.3.1
@@ -47,8 +47,8 @@ packages:
   '@fontsource/huninn@5.3.1':
     resolution: {integrity: sha512-HtOVUW6s2t0pLPG0eKNh+WFAb345BYax0/4HJWpbfcEE9vXteHrm/guhmP+gBu/zBcgze3I1IstEz6ztr8JYfw==}
 
-  '@fontsource/iansui@5.3.1':
-    resolution: {integrity: sha512-bUH6dwlGa7XWRWH8R5isywTWA2Xw6dxWFDct19uMHA3+thRojBq4x0BQzyNoM3oUDLPAwBC+lEb3PuvoSYOQbQ==}
+  '@fontsource/iansui@5.3.2':
+    resolution: {integrity: sha512-H/XGePOnPE4Xu29xvu3WP3uca4JVNqWn1ODhzAKWI4KsR5LNpfyyJ5fAyaHyuLJX8meE2dpJ4RrxxAxvm9nUZg==}
 
   '@fontsource/lxgw-wenkai-tc@5.3.1':
     resolution: {integrity: sha512-oulAMD2B40s+em16ZgcawwoVcBLBackzByuNzOg6D99J4G5Jjf6QyDvQFHWt3lIy3GgzQGGiU9mjIUvx5k7r4A==}
@@ -199,7 +199,7 @@ snapshots:
 
   '@fontsource/huninn@5.3.1': {}
 
-  '@fontsource/iansui@5.3.1': {}
+  '@fontsource/iansui@5.3.2': {}
 
   '@fontsource/lxgw-wenkai-tc@5.3.1': {}
 

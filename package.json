@@ -23,7 +23,7 @@
     "fonts:check": "node scripts/fonts-generate.ts --check"
   },
   "devDependencies": {
-    "@fontsource-variable/noto-serif-tc": "5.3.1",
+    "@fontsource-variable/noto-serif-tc": "5.3.2",
     "@fontsource/cactus-classical-serif": "5.3.1",
     "@fontsource/huninn": "5.3.1",
     "@fontsource/iansui": "5.3.1",
